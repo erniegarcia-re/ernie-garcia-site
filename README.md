@@ -84,7 +84,7 @@ The three About paragraphs in `index.html` start with `[Placeholder]`. Replace t
 
 The site address will be:
 
-**https://erniegarcia-re.github.io/-ernie-garcia-site/**
+**https://erniegarcia-re.github.io/ernie-garcia-site/**
 
 Every time you commit a change to `main`, the live site updates automatically within a minute or two.
 
@@ -92,7 +92,7 @@ Note: the repository must be public for free GitHub Pages (private repositories 
 
 ### Optional: a custom domain
 
-If you buy a domain (for example erniegarciabernal.com), enter it under **Settings > Pages > Custom domain** and follow GitHub's instructions for the DNS records. Then update the `https://erniegarcia-re.github.io/-ernie-garcia-site/` addresses in the `<head>` of `index.html` to your new domain.
+If you buy a domain (for example erniegarciabernal.com), enter it under **Settings > Pages > Custom domain** and follow GitHub's instructions for the DNS records. Then update the `https://erniegarcia-re.github.io/ernie-garcia-site/` addresses in the `<head>` of `index.html` to your new domain.
 
 ## Privacy reminder
 
