@@ -71,7 +71,7 @@ If your logo is a `.jpg` or `.svg` instead of `.png`, either convert it, or uplo
 
 ## Editing the About text
 
-The three About paragraphs in `index.html` start with `[Placeholder]`. Replace them with your own words.
+The About paragraphs are in `index.html`, in the section that starts with `<section class="section" id="about">`. Change the text between the `<p>` and `</p>` tags.
 
 ## Publishing free on GitHub Pages
 
