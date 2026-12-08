@@ -64,9 +64,9 @@ If your logo is a `.jpg` or `.svg` instead of `.png`, either convert it, or uplo
 
 ## Turning on the contact form (Formspree)
 
-1. Create a free account at https://formspree.io and create a new form using erniegarcia.re@gmail.com.
-2. Formspree gives you an endpoint like `https://formspree.io/f/abcdwxyz`.
-3. In `index.html`, find `https://formspree.io/f/YOUR_FORM_ID` and replace `YOUR_FORM_ID` with your ID (for example `abcdwxyz`).
+1. Create a free account at https://formspree.io and create a new form using egarcia@bennettwilliams.com.
+2. Formspree gives each form an endpoint. This site's form uses `https://formspree.io/f/xbgylbdv`.
+3. That endpoint is already set as the form's `action` in `index.html`. If you ever create a new Formspree form, replace `xbgylbdv` there with the new form's ID.
 4. Commit, then send yourself a test message from the live site. Formspree asks you to confirm the first submission by email.
 
 ## Editing the About text
