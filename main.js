@@ -63,6 +63,17 @@
     if (meta) body.appendChild(el("p", "listing-meta", meta));
     if (listedWith) body.appendChild(el("p", "listing-agent", "Listed with " + listedWith));
 
+    if (Array.isArray(item.spaces) && item.spaces.length) {
+      var details = el("details");
+      details.appendChild(el("summary", "listing-link", "View " + item.spaces.length + " suites and rates"));
+      var spaces = el("ul", "listing-meta");
+      item.spaces.forEach(function (space) {
+        spaces.appendChild(el("li", "", clean(space)));
+      });
+      details.appendChild(spaces);
+      body.appendChild(details);
+    }
+
     if (item.callOffice === true && officePhone) {
       var callLink = el("a", "listing-link", "Call for details: " + officePhone.textContent.trim());
       callLink.href = officePhone.getAttribute("href");
