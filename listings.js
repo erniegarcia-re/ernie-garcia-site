@@ -87,4 +87,31 @@ const LISTINGS = [
     listedWith: "",
     callOffice: true
   },
+  {
+    address: "Regency Executive Offices",
+    city: "2173 Embassy Dr, Lancaster, PA 17603",
+    photo: "assets/listings/1-regency-executive-offices.jpg",
+    size: "Furnished office suites",
+    price: "From $995/mo",
+    status: "For Lease",
+    link: "",
+    listedWith: "Tom Troccoli",
+    callOffice: true,
+    spaces: [
+      "Suite 158: $32,340/yr",
+      "Suite 166-168: $39,000/yr",
+      "Suite 251: $13,140/yr",
+      "Suite 253: $16,740/yr",
+      "Suite 255: $16,740/yr",
+      "Suite 259: $11,940/yr",
+      "Suite 260: $11,940/yr",
+      "Suite 273: $11,940/yr",
+      "Suite 274: $13,140/yr",
+      "Suite 358: $17,400/yr",
+      "Suite 359: $14,340/yr",
+      "Suite 372: $17,400/yr",
+      "Suite 378: $13,800/yr",
+      "4th Floor Suite: $77,500/yr incl. NNN"
+    ]
+  },
 ];
