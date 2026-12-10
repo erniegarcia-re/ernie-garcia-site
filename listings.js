@@ -62,7 +62,29 @@ const LISTINGS = [
     price: "$23.95/SF/yr NNN",
     status: "For Lease",
     link: "",
-    listedWith: "Tom Troccoli",
+    listedWith: "Tom Troccoli & Joshua Miller",
+    callOffice: true
+  },
+  {
+    address: "131 Centerville Rd",
+    city: "Lancaster, PA 17603",
+    photo: "assets/listings/1-131-centerville-rd.jpg",
+    size: "4,494 SF office",
+    price: "$24.95/SF/yr NNN",
+    status: "For Lease",
+    link: "",
+    listedWith: "Tom Troccoli & Joshua Miller",
+    callOffice: true
+  },
+  {
+    address: "1119 Manheim Pike",
+    city: "Lancaster, PA 17601",
+    photo: "assets/listings/2-1119-manheim-pike.png",
+    size: "2,010 SF",
+    price: "$375,000",
+    status: "Under Contract",
+    link: "",
+    listedWith: "",
     callOffice: true
   },
 ];
