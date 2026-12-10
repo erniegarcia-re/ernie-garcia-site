@@ -28,6 +28,8 @@
     return (value === undefined || value === null) ? "" : String(value).trim();
   }
 
+  var officePhone = document.querySelector('#contact .contact-list a[href^="tel:"]');
+
   listings.forEach(function (item) {
     if (!item) return;
     var address = clean(item.address);
@@ -61,7 +63,11 @@
     if (meta) body.appendChild(el("p", "listing-meta", meta));
     if (listedWith) body.appendChild(el("p", "listing-agent", "Listed with " + listedWith));
 
-    if (/^https?:\/\//i.test(link)) {
+    if (item.callOffice === true && officePhone) {
+      var callLink = el("a", "listing-link", "Call for details: " + officePhone.textContent.trim());
+      callLink.href = officePhone.getAttribute("href");
+      body.appendChild(callLink);
+    } else if (/^https?:\/\//i.test(link)) {
       var a = el("a", "listing-link", "View details →");
       a.href = link;
       a.target = "_blank";
