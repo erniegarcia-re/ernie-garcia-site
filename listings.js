@@ -17,6 +17,7 @@
  *    status     - e.g. "For Sale", "For Lease", "Under Contract", "Sold"
  *    link       - full web address for more details (flyer, LoopNet,
  *                 Bennett Williams page). Use "" if there is none.
+ *    callOffice - true to show the office phone instead of a details link.
  *    listedWith - leave as "" for your own listings. For a listing
  *                 shared with a colleague, put their name, e.g. "Tom",
  *                 and the card will show "Listed with Tom".
@@ -49,29 +50,19 @@
  *   - If the listings section goes blank after an edit, check for a
  *     missing quote mark, comma or brace.
  *
- *  The two listings below are SAMPLES. Overwrite or delete them.
  * =====================================================================
  */
 
 const LISTINGS = [
   {
-    address: "123 Sample Street",
-    city: "Lancaster, PA",
-    photo: "assets/listings/sample-1.jpg",
-    size: "5,000 SF",
-    price: "$12/SF/yr NNN",
+    address: "Woods Edge Shopping Center, Space 20",
+    city: "100 S Centerville Rd, Lancaster, PA 17601",
+    photo: "assets/listings/1-woods-edge-unit-20.jpg",
+    size: "1,540 SF retail",
+    price: "$23.95/SF/yr NNN",
     status: "For Lease",
     link: "",
-    listedWith: ""
-  },
-  {
-    address: "456 Example Avenue",
-    city: "Columbia, PA",
-    photo: "assets/listings/sample-2.jpg",
-    size: "2,400 SF",
-    price: "$450,000",
-    status: "For Sale",
-    link: "",
-    listedWith: ""
+    listedWith: "Tom Troccoli",
+    callOffice: true
   },
 ];
